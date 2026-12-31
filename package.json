@@ -1,0 +1,40 @@
+{
+  "name": "forma-creative-agent",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "scripts": {
+    "demo": "node --import tsx server/index.ts --dev --demo",
+    "connect": "node --import tsx server/setup.ts",
+    "dev": "node --import tsx server/index.ts --dev",
+    "check": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "build": "npm run check && vite build",
+    "start": "node --import tsx server/index.ts",
+    "build:demo": "vite build --base ./ --mode showcase --outDir dist-sample && node server/sample-build.mjs"
+  },
+  "dependencies": {
+    "@fal-ai/client": "1.11.0-alpha.4",
+    "@fontsource-variable/dm-sans": "^5.2.0",
+    "@fontsource/instrument-serif": "^5.2.0",
+    "@google/model-viewer": "4.4.0",
+    "@openuidev/react-lang": "1.4.3",
+    "express": "^5.2.1",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tsx": "^4.21.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1"
+  }
+}
